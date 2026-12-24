@@ -1,0 +1,4 @@
+schema/
+*.log
+.env
+venv/
