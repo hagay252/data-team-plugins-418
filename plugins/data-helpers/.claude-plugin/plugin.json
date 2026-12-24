@@ -1,0 +1,8 @@
+{
+  "name": "data-helpers",
+  "description": "Helpers for understanding database tables and schemas",
+  "version": "1.0.0",
+  "author": {
+    "name": "Hagay"
+  }
+}
