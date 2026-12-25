@@ -1,0 +1,14 @@
+{
+  "name": "data-team",
+  "description": "Shared Claude Code plugins for the data team",
+  "owner": {
+    "name": "Hagay"
+  },
+  "plugins": [
+    {
+      "name": "data-helpers",
+      "source": "./plugins/data-helpers",
+      "description": "Helpers for understanding database tables and schemas"
+    }
+  ]
+}
