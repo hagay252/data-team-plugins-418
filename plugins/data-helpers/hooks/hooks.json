@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo \"data-helpers: a file was just edited\" >> data-helpers-hook.log"
+          }
+        ]
+      }
+    ]
+  }
+}
